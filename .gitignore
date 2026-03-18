@@ -1,0 +1,183 @@
+# ============================
+# Python/Django 相关
+# ============================
+# Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+db.sqlite3
+*.sqlite3
+migrations/
+!migrations/__init__.py
+*.log
+*.pot
+*.pyc
+*.pyo
+*.orig
+*.rej
+*/.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.tox/
+.idea/
+
+# 虚拟环境/conda环境相关
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.conda/
+.vscode/
+.idea/
+
+# 构建输出
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+Pipfile.lock
+poetry.lock
+
+# 数据库文件
+*.db
+*.db-journal
+dump.sql
+*.dump
+
+# 安全文件
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+id_rsa
+id_dsa
+*.keystore
+*.jks
+
+# 配置文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+config.py
+settings/local.py
+*.conf
+*.cfg
+*.ini
+*.yml
+*.yaml
+local_settings.py
+*.local
+.aws/
+.ssh/
+
+# 静态文件
+staticfiles/
+media/
+uploads/
+*.DS_Store
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Vue3/前端 相关
+# ============================
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+
+# Vue
+dist/
+dist-ssr/
+*.local
+public/build/
+static/build/
+.nuxt/
+.nuxt/
+.output/
+.nuxt/
+.cache/
+.temp/
+
+# 构建输出
+.next/
+.nuxt/
+.vuepress/dist
+storybook-static/
+chromatic/
+
+# 依赖
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+shrinkwrap.yaml
+*.tgz
+
+# 编辑器
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# 测试
+coverage/
+.nyc_output/
+*.lcov
+*.cover
+.hypothesis/
+
+# 日志
+logs/
+*.log
+*.logs
+npm-debug.log*
+
+# 缓存
+.cache/
+.parcel-cache/
+
+# 临时文件
+*.tmp
+*.temp
+tmp/
+temp/
+.tmp/
+.temp/
+
+# 系统文件
+*.sys
+*.dmp
+*.stackdump
+crash.log
+
+# 忽略特定视频文件
+frontend/public/bg-video.mp4

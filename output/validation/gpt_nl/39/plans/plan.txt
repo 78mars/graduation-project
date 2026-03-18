@@ -1,0 +1,6 @@
+Destination cities: ['Abilene', 'Amarillo'],
+Transportation dates: ['2022-03-03', '2022-03-05', '2022-03-07'],
+Transportation methods between cities: ['Self-driving, from Killeen to Abilene, duration: 2 hours 56 mins, distance: 285 km, cost: 14', 'Self-driving, from Abilene to Amarillo, duration: 4 hours 10 mins, distance: 446 km, cost: 22', 'Self-driving, from Amarillo to Killeen, duration: 6 hours 58 mins, distance: 734 km, cost: 36'],
+Restaurants (3 meals per day): ["Bhikharam's, Abilene", 'The Grand Trunk Road, Abilene', 'Biryani Express, Abilene', 'Dilli Darbar, Abilene', 'Sindhi Kulfi, Abilene', 'Barista, Abilene', 'Shaan e Punjab, Amarillo', 'U Like, Amarillo', 'ADM Foodi, Amarillo', 'Burger Point, Amarillo', 'The Whippet, Amarillo', 'Guru Om Vanna, Amarillo', '-', '-', '-'],
+Attractions (1 per day): ['Frontier Texas!, Abilene', '12th Armored Division Memorial, Abilene', 'Amarillo Zoo, Amarillo', 'Cadillac Ranch, Amarillo', '-'],
+Accommodations (1 per city): ['Cozy Artists Apartment in Central Harlem, Abilene', 'Gramercy Park restful, cozy, sun-filled home, Amarillo']

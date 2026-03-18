@@ -1,0 +1,6 @@
+Destination cities: ['Alamosa', 'Grand Junction'],
+Transportation dates: ['2022-03-23', '2022-03-26', '2022-03-27'],
+Transportation methods between cities: ['Self-driving, from Cedar Rapids to Alamosa, duration: 14 hours 32 mins, distance: 1,540 km, cost: 77', 'Self-driving, from Alamosa to Grand Junction, duration: 4 hours 29 mins, distance: 396 km, cost: 19', 'Self-driving, from Grand Junction to Cedar Rapids, duration: 14 hours 53 mins, distance: 1,668 km, cost: 83'],
+Restaurants (3 meals per day): ['-', '-', 'Mehak Restaurant, Alamosa', 'Lahore, Alamosa', 'Hamburg To Hyderabad, Alamosa', 'Damascena Coffee House, Alamosa', 'Cafe Coffee Day - The Lounge, Alamosa', 'South Cafe, Alamosa', 'Cafe LazyMojo, Alamosa', 'Big B Pastry Shop, Grand Junction', "Austin's BBQ and Oyster Bar, Grand Junction", 'New Punjabi Khana, Grand Junction', 'Sinfully Yours, Grand Junction', '-', '-'],
+Attractions (1 per day): ['Rio Grande Farm Park, Alamosa', 'Los Caminos Antiguos Scenic Byway: Alamosa Entrance, Alamosa', 'Cole Park, Alamosa', 'Museum of the West, Museums of Western Colorado, Grand Junction', '-'],
+Accommodations (1 per city): ['Bright Creative Environment, Alamosa', 'Cool room Manhattan - Sleeps up to 3 guests, Grand Junction']

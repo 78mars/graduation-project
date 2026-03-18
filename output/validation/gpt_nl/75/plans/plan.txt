@@ -1,0 +1,6 @@
+Destination cities: ['Washington'],
+Transportation dates: ['2022-03-03', '2022-03-05'],
+Transportation methods between cities: ['Self-driving, from Jacksonville to Washington, duration: 10 hours 13 mins, distance: 1,136 km, cost: 56', 'Self-driving, from Washington to Jacksonville, duration: 10 hours 12 mins, distance: 1,136 km, cost: 56'],
+Restaurants (3 meals per day): ['-', '-', 'Manna Java World Cafe, Washington', 'Moradabadi Biryani, Washington', 'Biryani Point, Washington', 'Hearken Caf愆, Washington', 'The Hangar, Washington', '-', '-'],
+Attractions (1 per day): ['Seattle Aquarium, Washington', 'Beneath the Streets, Washington', '-'],
+Accommodations (1 per city): ['Stunning 2Bed/2BA + 300sqft deck by the river!, Washington']

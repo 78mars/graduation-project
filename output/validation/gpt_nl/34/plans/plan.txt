@@ -1,0 +1,6 @@
+Destination cities: ['Newark', 'Atlantic City'],
+Transportation dates: ['2022-03-06', '2022-03-08', '2022-03-10'],
+Transportation methods between cities: ['Self-driving, from Charlotte to Newark, duration: 9 hours 20 mins, distance: 992 km, cost: 49', 'Self-driving, from Newark to Atlantic City, duration: 1 hour 56 mins, distance: 190 km, cost: 9', 'Self-driving, from Atlantic City to Charlotte, duration: 8 hours 56 mins, distance: 955 km, cost: 47'],
+Restaurants (3 meals per day): ['Pizza Hut, Newark', "Ahmed's, Newark", 'Tunday Kababi, Newark', 'Joshi Eating House, Newark', 'New Garden Hut, Newark', 'Baskin Robbins, Newark', "Ipshita's Cakes Mamma Bakes, Atlantic City", 'Agarwal Sweets, Atlantic City', 'Leman K韄lt韄r, Atlantic City', 'Cafe Coffee Day, Atlantic City', 'Sona Bridge Hotel, Atlantic City', "Gibson's Gourmet Burgers & Ribs, Atlantic City", '-', '-', '-'],
+Attractions (1 per day): ['The Newark Museum of Art, Newark', 'Branch Brook Park, Newark', 'Atlantic City Aquarium, Atlantic City', 'Atlantic City Boardwalk, Atlantic City', '-'],
+Accommodations (1 per city): ['1 Bedroom in UWS Manhattan, Newark', 'Spacious 1 BD w/washer dryer in UES, Atlantic City']

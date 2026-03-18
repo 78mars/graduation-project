@@ -1,0 +1,6 @@
+Destination cities: ['Los Angeles'],
+Transportation dates: ['2022-03-14', '2022-03-16'],
+Transportation methods between cities: ['Flight Number: F3818922, from Eugene to Los Angeles, Departure Time: 16:33, Arrival Time: 18:47', 'Self-driving, from Los Angeles to Eugene, duration: 13 hours 7 mins, distance: 1,377 km, cost: 68'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Elan - The Lodhi, Los Angeles', 'Shree Manakamna Fast Food, Los Angeles', 'Onokabe, Los Angeles', 'Chill Grill, Los Angeles', '-', '-'],
+Attractions (1 per day): ['-', 'Santa Monica Pier, Los Angeles', '-'],
+Accommodations (1 per city): ['Lovely studio, Los Angeles']

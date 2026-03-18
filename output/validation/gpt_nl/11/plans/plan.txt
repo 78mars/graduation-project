@@ -1,0 +1,6 @@
+Destination cities: ['Seattle'],
+Transportation dates: ['2022-03-29', '2022-03-31'],
+Transportation methods between cities: ['Self-driving, from Minneapolis to Seattle, duration: 23 hours 48 mins, distance: 2,666 km, cost: 133', 'Flight Number: F3514340, from Seattle to Minneapolis, Departure Time: 13:45, Arrival Time: 19:01'],
+Restaurants (3 meals per day): ['-', '-', '-', 'wagamama, Seattle', 'Celebration Multi Cuisine Restaurant, Seattle', 'The Sassy Spoon, Seattle', 'Deli Chic, Seattle', 'Hot Chimney, Seattle', 'Food Brigade, Seattle'],
+Attractions (1 per day): ['-', 'The Seattle Great Wheel, Seattle', 'Seattle Aquarium, Seattle'],
+Accommodations (1 per city): ['private spacious LES bedroom, Seattle']

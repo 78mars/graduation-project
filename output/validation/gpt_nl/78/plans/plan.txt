@@ -1,0 +1,6 @@
+Destination cities: ['Albuquerque'],
+Transportation dates: ['2022-03-16', '2022-03-18'],
+Transportation methods between cities: ['Self-driving, from Chicago to Albuquerque, duration: 19 hours 20 mins, distance: 2,153 km, cost: 107', 'Self-driving, from Albuquerque to Chicago, duration: 19 hours 20 mins, distance: 2,151 km, cost: 107'],
+Restaurants (3 meals per day): ['-', '-', '-', "Alley's Urbane Cafe, Albuquerque", 'Hunger Tales, Albuquerque', 'La Parada, Albuquerque', 'Choco House, Albuquerque', "Thatcher's Barbeque and Grill, Albuquerque", '-'],
+Attractions (1 per day): ['-', 'Albuquerque Museum, Albuquerque', 'New Mexico Museum of Natural History and Science, Albuquerque'],
+Accommodations (1 per city): ['Harlem apartment, Albuquerque']

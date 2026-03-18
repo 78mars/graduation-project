@@ -1,0 +1,6 @@
+Destination cities: ['Philadelphia'],
+Transportation dates: ['2022-03-02', '2022-03-04'],
+Transportation methods between cities: ['Self-driving, from Sarasota to Philadelphia, duration: 16 hours 13 mins, distance: 1,764 km, cost: 88', 'Flight Number: F3633008, from Philadelphia to Sarasota, Departure Time: 08:06, Arrival Time: 10:51'],
+Restaurants (3 meals per day): ['-', '-', 'Hippopotamus - Museum Hotel, Philadelphia', 'Pizza Hut, Philadelphia', 'Chandu Chat Bhandar, Philadelphia', 'Asian Chopstick, Philadelphia', 'Brothers Dhaba, Philadelphia', '-', '-'],
+Attractions (1 per day): ['Independence National Historical Park, Philadelphia', 'The Franklin Institute, Philadelphia', '-'],
+Accommodations (1 per city): ['Modern Luxury Apartment in Heart of Williamsburg, Philadelphia']

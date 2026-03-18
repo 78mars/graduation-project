@@ -1,0 +1,6 @@
+Destination cities: ['Myrtle Beach'],
+Transportation dates: ['2022-03-13', '2022-03-15'],
+Transportation methods between cities: ['Flight Number: F3927581, from Washington to Myrtle Beach, Departure Time: 11:03, Arrival Time: 13:31', 'Self-driving, from Myrtle Beach to Washington, duration: 6 hours 45 mins, distance: 693 km, cost: 34'],
+Restaurants (3 meals per day): ['-', "Catfish Charlie's, Myrtle Beach", 'Punjabi Tadka, Myrtle Beach', 'Tapas - Jaypee Vasant Continental, Myrtle Beach', 'Bread & Pasta, Myrtle Beach', 'Be Bhukkad, Myrtle Beach', '-', '-', '-'],
+Attractions (1 per day): ['SkyWheel Myrtle Beach, Myrtle Beach', 'WonderWorks Myrtle Beach, Myrtle Beach', '-'],
+Accommodations (1 per city): ['Adorable Polly Pocket-Sized Prospect Heights Space, Myrtle Beach']

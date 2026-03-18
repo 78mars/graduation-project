@@ -1,0 +1,6 @@
+Destination cities: ['Santa Maria'],
+Transportation dates: ['2022-03-10', '2022-03-12'],
+Transportation methods between cities: ['Self-driving, from Las Vegas to Santa Maria, duration: 6 hours 17 mins, distance: 634 km, cost: 31', 'Self-driving, from Santa Maria to Las Vegas, duration: 6 hours 19 mins, distance: 636 km, cost: 31'],
+Restaurants (3 meals per day): ['Jungli Moon Dance Restaurant, Santa Maria', 'The Drunk House, Santa Maria', 'Bhappe Di Hatti, Santa Maria', 'Pirates of Grill, Santa Maria', 'PappaRich, Santa Maria', 'Indian By Nature, Santa Maria', 'The Belly Giggles, Santa Maria', '-', '-'],
+Attractions (1 per day): ['Santa Maria Museum of Flight, Santa Maria', 'Santa Maria Valley Discovery Museum, Santa Maria', '-'],
+Accommodations (1 per city): ['Cozy apartment near Central Park, Santa Maria']

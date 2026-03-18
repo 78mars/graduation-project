@@ -1,0 +1,6 @@
+Destination cities: ['Moline', 'Belleville'],
+Transportation dates: ['2022-03-02', '2022-03-05', '2022-03-06'],
+Transportation methods between cities: ['Self-driving, from Orlando to Moline, duration: 17 hours 42 mins, distance: 1,966 km, cost: 98', 'Self-driving, from Moline to Belleville, duration: 3 hours 59 mins, distance: 417 km, cost: 20', 'Self-driving, from Belleville to Orlando, duration: 14 hours 16 mins, distance: 1,576 km, cost: 78'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Pinch Of China, Moline', 'Grills N Chills, Moline', 'Ashok Meat Wala, Moline', 'Hot Pot, Moline', 'Arabian Knights, Moline', 'C Cube, Moline', 'Best Biryani, Belleville', 'Tucks and Bao, Belleville', 'RollsKing, Belleville', 'Twomato Foods, Belleville', '-', '-'],
+Attractions (1 per day): ['Black Hawk State Historic Site, Moline', 'Browning Park, Moline', 'Schwiebert Riverfront Park, Moline', 'Schranz Memorial Park, Belleville', '-'],
+Accommodations (1 per city): ['Sunny duplex near Central Park, Moline', 'Near Yankee Stadium, Belleville']

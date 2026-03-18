@@ -1,0 +1,6 @@
+Destination cities: ['Appleton'],
+Transportation dates: ['2022-03-04', '2022-03-06'],
+Transportation methods between cities: ['Self-driving, from Denver to Appleton, duration: 15 hours 36 mins, distance: 1,728 km, cost: 86', 'Flight Number: F3828308, from Appleton to Denver, Departure Time: 08:23, Arrival Time: 10:37'],
+Restaurants (3 meals per day): ['-', '-', "Mathew's Cafe, Appleton", 'Fire n Ice, Appleton', 'Valonia, Appleton', 'The Kathis, Appleton', 'Sardaar Ji Chaap & Rolls, Appleton', '-', '-'],
+Attractions (1 per day): ['Hearthstone Historic House Museum, Appleton', 'The History Museum at the Castle, Appleton', '-'],
+Accommodations (1 per city): ['(B) Room for 2 - sharing bath, Appleton']

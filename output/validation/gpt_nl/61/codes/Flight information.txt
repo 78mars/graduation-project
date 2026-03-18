@@ -1,0 +1,31 @@
+
+    ########## Flight response ##########
+    # Run FlightSearch to get flight info for New York as origin, list of cities, city_0, and dates ["2022-03-14", "2022-03-15", "2022-03-16"]
+    flight_info_ny = FlightSearch.run_for_all_cities_and_dates('New York', cities, [city_0], ["2022-03-14", "2022-03-15", "2022-03-16"])
+    
+    # Get specific flight price info with New York as origin and final destination, specific city, and departure date for 2 transportations
+    flight_0_price_list_ny, flight_0_price_list_length_ny = FlightSearch.get_info(flight_info_ny, 'New York', variables['city'][0], variables['departure_dates'][0], 'Price')
+    flight_1_price_list_ny, flight_1_price_list_length_ny = FlightSearch.get_info(flight_info_ny, variables['city'][0], 'New York', variables['departure_dates'][1], 'Price')
+    
+    # Set 'flight_index' variable for 2 transportations
+    variables['flight_index_ny'] = [Int('flight_ny_{}_index'.format(i)) for i in range(2)]
+    
+    # Assert 2 'flight_index' variables are within valid range if taking flight, assert flight index to be -1 if not taking flight
+    s.assert_and_track(Implies(variables['flight_ny'][0], And(variables['flight_index_ny'][0] >= 0, variables['flight_index_ny'][0] < flight_0_price_list_length_ny)), 'valid flight index for flight ny 0')
+    s.assert_and_track(Implies(variables['flight_ny'][1], And(variables['flight_index_ny'][1] >= 0, variables['flight_index_ny'][1] < flight_1_price_list_length_ny)), 'valid flight index for flight ny 1')
+    s.assert_and_track(Implies(Not(variables['flight_ny'][0]), variables['flight_index_ny'][0] == -1), 'valid flight index for flight ny 0')
+    s.assert_and_track(Implies(Not(variables['flight_ny'][1]), variables['flight_index_ny'][1] == -1), 'valid flight index for flight ny 1')
+    
+    # Calculate flight price for 4 people for 2 transportations based on flight index variable
+    flight_0_price_ny = 4 * FlightSearch.get_info_for_index(flight_0_price_list_ny, variables['flight_index_ny'][0])
+    flight_1_price_ny = 4 * FlightSearch.get_info_for_index(flight_1_price_list_ny, variables['flight_index_ny'][1])
+    
+    # Get specific flight arrival time info with New York as origin and final destination, specific city, and departure date for 2 transportations
+    flight_0_arrtime_list_ny, _ = FlightSearch.get_info(flight_info_ny, 'New York', variables['city'][0], variables['departure_dates'][0], 'ArrTime')
+    flight_1_arrtime_list_ny, _ = FlightSearch.get_info(flight_info_ny, variables['city'][0], 'New York', variables['departure_dates'][1], 'ArrTime')
+    
+    # Calculate flight arrival time for 2 transportations based on flight index variable
+    flight_0_arrtime_ny = FlightSearch.get_info_for_index(flight_0_arrtime_list_ny, variables['flight_index_ny'][0])
+    flight_1_arrtime_ny = FlightSearch.get_info_for_index(flight_1_arrtime_list_ny, variables['flight_index_ny'][1])
+    ########## Flight response ends ##########
+    

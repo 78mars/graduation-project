@@ -1,0 +1,6 @@
+Destination cities: ['Abilene', 'Amarillo'],
+Transportation dates: ['2022-03-25', '2022-03-28', '2022-03-29'],
+Transportation methods between cities: ['Self-driving, from Albuquerque to Abilene, duration: 7 hours 29 mins, distance: 785 km, cost: 39', 'Self-driving, from Abilene to Amarillo, duration: 4 hours 10 mins, distance: 446 km, cost: 22', 'Self-driving, from Amarillo to Albuquerque, duration: 4 hours 14 mins, distance: 464 km, cost: 23'],
+Restaurants (3 meals per day): ['Otik Hotshop, Abilene', 'Lotus Kitchen, Abilene', 'Linx - Premier Inn, Abilene', 'Cakes Degree, Abilene', 'Gelato Vinto, Abilene', "Tomato's, Abilene", 'Scrummy Bites, Abilene', 'Chateau Garlic, Abilene', 'Biryani Express, Abilene', 'Sugar Daddy Bakers, Amarillo', 'Matrix - Jaypee Greens, Amarillo', 'Wood Box Cafe, Amarillo', '-', '-', '-'],
+Attractions (1 per day): ['Historic Fort Phantom Hill, Abilene', 'Frontier Texas!, Abilene', 'The Grace Museum, Abilene', 'Texas Air & Space Museum, Amarillo', '-'],
+Accommodations (1 per city): ['Entire Home / Apt in Williamsburg + Rooftop, Abilene', 'Trendy Brooklyn Room - 20mins from Manhattan, Amarillo']

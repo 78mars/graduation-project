@@ -1,0 +1,6 @@
+Destination cities: ['Buffalo', 'Niagara Falls'],
+Transportation dates: ['2022-03-10', '2022-03-12', '2022-03-14'],
+Transportation methods between cities: ['Self-driving, from Greer to Buffalo, duration: 11 hours 19 mins, distance: 1,200 km, cost: 60', 'Self-driving, from Buffalo to Niagara Falls, duration: 26 mins, distance: 31.9 km, cost: 1', 'Self-driving, from Niagara Falls to Greer, duration: 11 hours 41 mins, distance: 1,228 km, cost: 61'],
+Restaurants (3 meals per day): ['-', 'A侓侓k Kahve, Buffalo', 'Chopsticks, Buffalo', 'Big Fish Eatery, Buffalo', 'Chily Hut, Buffalo', 'Lutyens Cocktail House, Buffalo', 'Scratch, Niagara Falls', 'Tamura, Niagara Falls', 'Giapo, Niagara Falls', 'Baskin Robbins, Niagara Falls', 'Divine Bites, Niagara Falls', 'Little Punjab, Niagara Falls', 'Everest Momos & Chinese Fast Food, Niagara Falls', '-', '-'],
+Attractions (1 per day): ['Canalside, Buffalo', 'Buffalo and Erie County Botanical Gardens, Buffalo', 'Journey Behind the Falls, Niagara Falls', 'Cave of the Winds, Niagara Falls', '-'],
+Accommodations (1 per city): ['Hospitality on Propsect Pk-12 yrs Hosting Legally!, Buffalo', 'Harlem Oasis, Niagara Falls']

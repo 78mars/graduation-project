@@ -1,0 +1,6 @@
+Destination cities: ['Nashville', 'Knoxville'],
+Transportation dates: ['2022-03-05', '2022-03-08', '2022-03-09'],
+Transportation methods between cities: ['Self-driving, from Richmond to Nashville, duration: 9 hours 3 mins, distance: 989 km, cost: 49', 'Self-driving, from Nashville to Knoxville, duration: 2 hours 42 mins, distance: 290 km, cost: 14', 'Self-driving, from Knoxville to Richmond, duration: 6 hours 23 mins, distance: 701 km, cost: 35'],
+Restaurants (3 meals per day): ['-', 'GoGourmet, Nashville', 'Kettle & Kegs, Nashville', 'Veg Hut, Nashville', 'Kargo, Nashville', 'Town Hall, Nashville', 'Bablu Fast Food, Nashville', 'Punjabi Virsa, Nashville', 'Sagar Dhaba, Nashville', 'Sky On 57, Knoxville', 'Cafe El Chico, Knoxville', 'Chaat Corner, Knoxville', 'Cafe Coffee Day, Knoxville', '-', '-'],
+Attractions (1 per day): ['Nashville Zoo at Grassmere, Nashville', 'Johnny Cash Museum, Nashville', 'Belle Meade Historic Site & Winery, Nashville', "World's Fair Park, Knoxville", '-'],
+Accommodations (1 per city): ['Lovely room in heart of Williamsburg, Nashville', 'The Diamond Room, Knoxville']

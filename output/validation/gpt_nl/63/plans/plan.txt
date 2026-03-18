@@ -1,0 +1,6 @@
+Destination cities: ['Twin Falls'],
+Transportation dates: ['2022-03-25', '2022-03-27'],
+Transportation methods between cities: ['Self-driving, from Salt Lake City to Twin Falls, duration: 3 hours 13 mins, distance: 351 km, cost: 17', 'Self-driving, from Twin Falls to Salt Lake City, duration: 3 hours 14 mins, distance: 351 km, cost: 17'],
+Restaurants (3 meals per day): ["Domino's Pizza, Twin Falls", 'Thai Paradise, Twin Falls', 'Meghraj Food Court, Twin Falls', "New Sethi's, Twin Falls", 'Waterfront - Radisson Blu, Twin Falls', 'Cake Point, Twin Falls', '-', '-', '-'],
+Attractions (1 per day): ['Twin Falls City Park, Twin Falls', 'Snake River Canyon Rim Trail, Twin Falls', '-'],
+Accommodations (1 per city): ['2 Bed Private Entrance Williamsburg, Twin Falls']

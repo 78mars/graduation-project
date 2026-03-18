@@ -1,0 +1,6 @@
+Destination cities: ['Abilene', 'Amarillo'],
+Transportation dates: ['2022-03-05', '2022-03-06', '2022-03-09'],
+Transportation methods between cities: ['Self-driving, from Pittsburgh to Abilene, duration: 20 hours 22 mins, distance: 2,234 km, cost: 111', 'Self-driving, from Abilene to Amarillo, duration: 4 hours 10 mins, distance: 446 km, cost: 22', 'Self-driving, from Amarillo to Pittsburgh, duration: 19 hours 53 mins, distance: 2,185 km, cost: 109'],
+Restaurants (3 meals per day): ['-', '-', 'Mx Corn, Abilene', "Mishti's Kitchen, Amarillo", 'Burger Point, Amarillo', 'Punjabi Chaap Corner, Amarillo', 'Komachi, Amarillo', 'Cafe Coffee Day, Amarillo', 'Taneja Bakery, Amarillo', 'Subway, Amarillo', 'Wood Box Cafe, Amarillo', 'The Whippet, Amarillo', 'Mehfil Tawa Tandoor, Amarillo', 'Thalaivar, Amarillo', 'Kanha North & South Indian Veg., Amarillo'],
+Attractions (1 per day): ['-', 'Don Harrington Discovery Center, Amarillo', 'Amarillo Botanical Gardens, Amarillo', 'Amarillo Zoo, Amarillo', 'Cadillac Ranch, Amarillo'],
+Accommodations (1 per city): ['Cozy Artists Apartment in Central Harlem, Abilene', 'Gramercy Park restful, cozy, sun-filled home, Amarillo']

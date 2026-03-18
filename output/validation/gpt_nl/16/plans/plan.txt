@@ -1,0 +1,6 @@
+Destination cities: ['San Francisco'],
+Transportation dates: ['2022-03-03', '2022-03-05'],
+Transportation methods between cities: ['Flight Number: F3818870, from Spokane to San Francisco, Departure Time: 17:38, Arrival Time: 19:54', 'Self-driving, from San Francisco to Spokane, duration: 13 hours 57 mins, distance: 1,409 km, cost: 70'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Dilli 6, San Francisco', 'Aggarwal Sweet and Restaurant, San Francisco', 'Bebbe Da Degh, San Francisco', 'Anupam Eating Point, San Francisco', 'Chauhan Vatika, San Francisco', '-'],
+Attractions (1 per day): ['-', 'Golden Gate Bridge, San Francisco', '-'],
+Accommodations (1 per city): ['Room in Down town Brooklyn Parkslop, San Francisco']

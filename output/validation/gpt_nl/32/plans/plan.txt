@@ -1,0 +1,6 @@
+Destination cities: ['Seattle', 'Wenatchee'],
+Transportation dates: ['2022-03-02', '2022-03-03', '2022-03-06'],
+Transportation methods between cities: ['Flight Number: F3736891, from Omaha to Seattle, Departure Time: 14:43, Arrival Time: 16:28', 'Flight Number: F3858862, from Seattle to Wenatchee, Departure Time: 14:41, Arrival Time: 15:19', 'taxi, from Wenatchee to Omaha, duration: 22 hours 33 mins, distance: 2,487 km, cost: 2487'],
+Restaurants (3 meals per day): ['-', '-', 'The Sassy Spoon, Seattle', 'Deli Chic, Seattle', 'wagamama, Seattle', 'Mirchievous, Wenatchee', 'Mithaas, Wenatchee', 'Eat Golf Repeat, Wenatchee', 'Cup Cakes - Radisson Blu, Wenatchee', 'The Square - Hotel Novotel, Wenatchee', 'Bunz & Dogz, Wenatchee', 'New Laziz, Wenatchee', 'Bengal Sweet Palace, Wenatchee', 'Yo! China, Wenatchee', 'Cake N Gifts, Wenatchee'],
+Attractions (1 per day): ['The Gum Wall, Seattle', 'Wenatchee Confluence State Park, Wenatchee', 'Ohme Gardens, Wenatchee', 'Wenatchee Riverfront Park, Wenatchee', 'Wenatchee Valley Museum & Cultural Center, Wenatchee'],
+Accommodations (1 per city): ['Comfort Haven, Seattle', 'Cosy room in NYC, two blocks from Central Park!, Wenatchee']

@@ -40,8 +40,16 @@ from tools.googleDistanceMatrix.apis import *
 from tools.restaurants.apis import *
 import time
 
-OPENAI_API_KEY = os.environ['OPENAI_API_KEY']
+#OPENAI_API_KEY = os.environ['OPENAI_API_KEY']
 # GOOGLE_API_KEY = os.environ['GOOGLE_API_KEY']
+
+
+OPENAI_API_KEY = "sk-u0eBuIjFNyDyDreedp8dK45qkiRclXqYqZrwyluPgtQISJwb" 
+os.environ['OPENAI_API_KEY'] = OPENAI_API_KEY 
+
+openai.api_key = OPENAI_API_KEY
+openai.api_base = "https://www.dmxapi.cn/v1"
+
 
 actionMapping = {"FlightSearch":"flights","AttractionSearch":"attractions","GoogleDistanceMatrix":"googleDistanceMatrix","accommodationSearch":"accommodation","RestaurantSearch":"restaurants","CitySearch":"cities"}
 
@@ -182,6 +190,9 @@ def generate_as_plan(s, variables, query):
 
 def pipeline(query, mode, model, index, model_version = None):
     path =  f'output/{mode}/gpt_nl/{index}/'
+    #folder_name = f"{model}_{model_version}" if model_version else f"{model}_nl"
+    #path = f'output/{mode}/{folder_name}/{index}/'
+
     if not os.path.exists(path):
         os.makedirs(path)
         os.makedirs(path+'codes/')
@@ -236,7 +247,9 @@ def pipeline(query, mode, model, index, model_version = None):
     plan_json = ''
     codes = ''
     success = False
-    
+    # 1. 在 try 之前定义超时时间，确保无论哪里报错，except 都能读取到它
+    # -------------------------------------------------------------------------
+    timeout_ms = 180000  # 3分钟
     try:
         # json generated for postprocess only, not used in inputs to LLMs
         if model == 'gpt': query_json = json.loads(GPT_response(query_to_json_prompt + '{' + query + '}\n' + 'JSON:\n', model_version).replace('```json', '').replace('```', ''))
@@ -304,16 +317,35 @@ def pipeline(query, mode, model, index, model_version = None):
             f.close()
         with open('prompts/solve_{}.txt'.format(query_json['days']), 'r') as f:
             codes += f.read()
+
+        # 无论后面 exec 是否成功，先把这一轮生成的完整代码保存下来
+        with open(path + 'codes/' + 'codes.txt', 'w') as f:
+            f.write(codes)
+
         start = time.time()
-        exec(codes)
+        # 引入超时逻辑
+        timeout_code = f"from z3 import *\nset_param('timeout', {timeout_ms})\n" 
+        final_codes = timeout_code + codes
+
+        # 执行代码
+        exec(final_codes)
+
+        # exec(codes)
         exec_code = time.time()
         times.append(exec_code - start)
     except Exception as e:
-        with open(path+'codes/' + 'codes.txt', 'w') as f:
-            f.write(codes)
+        error_msg = str(e)
+        print(f"❌ Error or Timeout in query {index}: {error_msg}")
+
+        # with open(path+'codes/' + 'codes.txt', 'w') as f:
+        #     f.write(codes)
         f.close()
         with open(path+'plans/' + 'error.txt', 'w') as f:
-            f.write(str(e))
+            if "canceled" in error_msg.lower() or "timeout" in error_msg.lower() or "failed to recover model" in error_msg.lower():
+                f.write(f"TIMEOUT: Z3 solver exceeded {timeout_ms/1000} seconds.\nDetailed error: {error_msg}")
+            else:
+                f.write(f"Runtime Error: {error_msg}")
+            #f.write(str(e))
             # f.write(e.args)
         f.close()
     with open(path+'plans/' + 'time.txt', 'w') as f:
@@ -363,10 +395,22 @@ if __name__ == '__main__':
         query_data_list  = load_dataset('TravelPlanner','train')['train']
 
     numbers = [i for i in range(1,len(query_data_list)+1)]
+
+    # 【设置要跳过的黑名单】
+    # 以后如果还有卡死的（比如 89），直接加到这个列表里：[44, 57, 89]
+    skip_list = [8, 44, 57, 76, 81, 90]
     with get_openai_callback() as cb:
         
+
         for number in tqdm(numbers[:]):
-            path =  f'output/{args.set_type}/{args.model_name}/{number}/plans/'
+            # 1. 黑名单跳过
+            if number in skip_list:
+                print(f"Skipping problematic query {number}...")
+                continue
+
+            folder_name = "gpt_nl"
+            path = f'output/{args.set_type}/{folder_name}/{number}/plans/'
+            #path =  f'output/{args.set_type}/{args.model_name}/{number}/plans/'
             if not os.path.exists(path + 'plan.txt'):
                 print(number)
                 query = query_data_list[number-1]['query']

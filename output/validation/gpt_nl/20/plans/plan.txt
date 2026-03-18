@@ -1,0 +1,6 @@
+Destination cities: ['Orlando'],
+Transportation dates: ['2022-03-24', '2022-03-26'],
+Transportation methods between cities: ['Self-driving, from Providence to Orlando, duration: 18 hours 43 mins, distance: 2,025 km, cost: 101', 'Self-driving, from Orlando to Providence, duration: 18 hours 32 mins, distance: 2,015 km, cost: 100'],
+Restaurants (3 meals per day): ['-', '-', '-', "Domino's Pizza, Orlando", 'Dhabha 27, Orlando', 'Reena Restaurant, Orlando', 'Fun Bytes, Orlando', 'Vaango!, Orlando', '-'],
+Attractions (1 per day): ['-', 'The Wheel at ICON Park, Orlando', 'SeaWorld Orlando, Orlando'],
+Accommodations (1 per city): ['Private room. 1 bed, 2 guests, 3333 Broadway, Orlando']

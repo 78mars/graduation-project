@@ -1,0 +1,6 @@
+Destination cities: ['Tucson'],
+Transportation dates: ['2022-03-15', '2022-03-17'],
+Transportation methods between cities: ['Self-driving, from Oakland to Tucson, duration: 12 hours 40 mins, distance: 1,372 km, cost: 68', 'Self-driving, from Tucson to Oakland, duration: 12 hours 42 mins, distance: 1,373 km, cost: 68'],
+Restaurants (3 meals per day): ['-', 'Consort Restaurant, Tucson', "Giani's, Tucson", 'Mood 4 Food, Tucson', 'Uraki, Tucson', 'Culture Club - Bar De Tapas, Tucson', 'Eating Point, Tucson', 'Chutneez Restaurant Lounge & Bar, Tucson', '-'],
+Attractions (1 per day): ['Reid Park Zoo, Tucson', 'Pima Air & Space Museum, Tucson', '-'],
+Accommodations (1 per city): ['Huge, New and Green Oasis in Brooklyn, Tucson']

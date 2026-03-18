@@ -1,0 +1,6 @@
+Destination cities: ['Tampa'],
+Transportation dates: ['2022-03-28', '2022-03-30'],
+Transportation methods between cities: ['Self-driving, from Akron to Tampa, duration: 15 hours 37 mins, distance: 1,701 km, cost: 85', 'Flight Number: F3620300, from Tampa to Akron, Departure Time: 17:00, Arrival Time: 19:18'],
+Restaurants (3 meals per day): ['-', '-', "Alvi's Food Spot, Tampa", 'Gulati, Tampa', 'Brown Town, Tampa', 'Kobe Hibachi & Sushi, Tampa', 'Zaika, Tampa', 'Pind Balluchi, Tampa', '-'],
+Attractions (1 per day): ['Adventure Island, Tampa', 'The Florida Aquarium, Tampa', 'Busch Gardens Tampa Bay, Tampa'],
+Accommodations (1 per city): ['Bright duplex apartment, Tampa']

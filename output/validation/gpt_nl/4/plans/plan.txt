@@ -1,0 +1,6 @@
+Destination cities: ['Honolulu'],
+Transportation dates: ['2022-03-04', '2022-03-06'],
+Transportation methods between cities: ['Flight Number: F3584294, from Ontario to Honolulu, Departure Time: 10:11, Arrival Time: 14:46', 'Flight Number: F3584327, from Honolulu to Ontario, Departure Time: 14:35, Arrival Time: 22:02'],
+Restaurants (3 meals per day): ['-', '-', "Mama's Chinese Kitchen, Honolulu", 'Taj Sweets, Honolulu', 'Momo Milk, Honolulu', 'Chinese Hut Fast Food, Honolulu', 'Cafe Beverly, Honolulu', 'Dishoom, Honolulu', 'Pind Balluchi, Honolulu'],
+Attractions (1 per day): ['Bishop Museum, Honolulu', 'Iolani Palace, Honolulu', 'Aloha Tower, Honolulu'],
+Accommodations (1 per city): ['Harlem 1 BR, Private Master Bath, Honolulu']

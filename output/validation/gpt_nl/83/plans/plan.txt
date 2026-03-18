@@ -1,0 +1,6 @@
+Destination cities: ['Buffalo', 'Niagara Falls'],
+Transportation dates: ['2022-03-18', '2022-03-21', '2022-03-22'],
+Transportation methods between cities: ['Self-driving, from Denver to Buffalo, duration: 22 hours 7 mins, distance: 2,457 km, cost: 122', 'Self-driving, from Buffalo to Niagara Falls, duration: 26 mins, distance: 31.9 km, cost: 1', 'Self-driving, from Niagara Falls to Denver, duration: 22 hours 30 mins, distance: 2,482 km, cost: 124'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Nawwarah, Buffalo', 'Invitation Foodex, Buffalo', 'A侓侓k Kahve, Buffalo', 'Madhuvan Chinese Fast Food, Buffalo', 'Red Mango, Buffalo', 'Chopsticks, Buffalo', 'Hot Fork, Niagara Falls', 'Capital Grill, Niagara Falls', 'Tamura, Niagara Falls', "Giani's, Niagara Falls", 'Rollplay, Niagara Falls', 'Meenu Caterers, Niagara Falls'],
+Attractions (1 per day): ['-', 'The Buffalo Zoo, Buffalo', 'Canalside, Buffalo', 'Cave of the Winds, Niagara Falls', 'Niagara SkyWheel, Niagara Falls'],
+Accommodations (1 per city): ['Beautiful Light Filled Apartment in New York City!, Buffalo', 'Private Guestroom in Landmark Bklyn Brownstone, Niagara Falls']

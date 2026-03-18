@@ -1,0 +1,1 @@
+Runtime Error: name 'all_accommodation_price' is not defined

@@ -1,0 +1,6 @@
+Destination cities: ['Las Vegas'],
+Transportation dates: ['2022-03-29', '2022-03-31'],
+Transportation methods between cities: ['Self-driving, from St. Louis to Las Vegas, duration: 22 hours 55 mins, distance: 2,570 km, cost: 128', 'Flight Number: F3991094, from Las Vegas to St. Louis, Departure Time: 20:37, Arrival Time: 01:37'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Saara Veg, Las Vegas', 'Moti Mahal Deluxe Advant, Las Vegas', 'Subway, Las Vegas', '-', '-', '-'],
+Attractions (1 per day): ['-', 'SkyJump, Las Vegas', '-'],
+Accommodations (1 per city): ['Cozy modern stay, Las Vegas']

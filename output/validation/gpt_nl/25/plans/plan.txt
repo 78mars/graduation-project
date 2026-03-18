@@ -1,0 +1,6 @@
+Destination cities: ['Pellston', 'Traverse City'],
+Transportation dates: ['2022-03-25', '2022-03-27', '2022-03-29'],
+Transportation methods between cities: ['Self-driving, from Jacksonville to Pellston, duration: 18 hours 34 mins, distance: 2,032 km, cost: 101', 'Self-driving, from Pellston to Traverse City, duration: 1 hour 49 mins, distance: 137 km, cost: 6', 'Self-driving, from Traverse City to Jacksonville, duration: 18 hours 36 mins, distance: 1,984 km, cost: 99'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Monis Kada Hotel, Pellston', 'Johnnie Mars, Pellston', 'Aroos Damascus, Pellston', "Famous Dave's, Traverse City", 'Standard Sweets & Confectioners, Traverse City', 'Deepu Fish & Chicken, Traverse City', 'Tasty Bites, Traverse City', 'Dragonfly, Traverse City', 'Tasty But Healthy, Traverse City', 'Kents Fast Food, Traverse City', 'French Toast, Traverse City', '-'],
+Attractions (1 per day): ['-', 'Pellston Pioneer Park, Pellston', 'Hippie Tree, Traverse City', "World's Largest Cherry Pie Pan, Traverse City", "Great Lakes Children's Museum, Traverse City"],
+Accommodations (1 per city): ["Designer's Beautiful 2BR Apartment in NOLITA/SOHO, Pellston", 'Cozy , Cute and Spacious one bedroom Brooklyn Apt, Traverse City']

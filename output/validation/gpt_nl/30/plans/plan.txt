@@ -1,0 +1,6 @@
+Destination cities: ['Evansville', 'South Bend'],
+Transportation dates: ['2022-03-10', '2022-03-11', '2022-03-14'],
+Transportation methods between cities: ['Self-driving, from Key West to Evansville, duration: 18 hours 21 mins, distance: 1,961 km, cost: 98', 'Self-driving, from Evansville to South Bend, duration: 5 hours 1 min, distance: 512 km, cost: 25', 'Self-driving, from South Bend to Key West, duration: 22 hours 38 mins, distance: 2,406 km, cost: 120'],
+Restaurants (3 meals per day): ['-', '-', 'Street 5, Evansville', "Kapil Dev's Eleven, Evansville", 'Swaad, South Bend', 'True Blue, South Bend', 'It潴籹 Sinful, South Bend', 'Cheers Lounge Bar, South Bend', 'Mughli, South Bend', 'Lotus Pond, South Bend', 'Chocofairies, South Bend', 'New Durga Corner, South Bend', 'Madaan Confectionery, South Bend', 'Our Story Bistro & Tea Room, South Bend', 'Yo! China, South Bend'],
+Attractions (1 per day): ['-', 'Studebaker National Museum, South Bend', 'South Bend Museum of Art, South Bend', 'Potawatomi Zoo, South Bend', 'The History Museum, South Bend'],
+Accommodations (1 per city): ['1BR in Newly Renovated Apartment - Rm C, Bushwick!, Evansville', 'Private room/bathroom on the Upper West Side, South Bend']

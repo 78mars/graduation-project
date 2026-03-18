@@ -1,0 +1,6 @@
+Destination cities: ['Moline', 'Belleville'],
+Transportation dates: ['2022-03-05', '2022-03-06', '2022-03-09'],
+Transportation methods between cities: ['Self-driving, from Colorado Springs to Moline, duration: 12 hours 49 mins, distance: 1,467 km, cost: 73', 'Self-driving, from Moline to Belleville, duration: 3 hours 59 mins, distance: 417 km, cost: 20', 'Self-driving, from Belleville to Colorado Springs, duration: 12 hours 31 mins, distance: 1,366 km, cost: 68'],
+Restaurants (3 meals per day): ['-', '-', 'Zoe, Moline', 'Chocolate Temptation, Belleville', 'Tucks and Bao, Belleville', 'Moti Mahal Delux, Belleville', 'RollsKing, Belleville', 'Fuji Japanese Steak House, Belleville', 'SnacksWale.com, Belleville', 'Ajeet Fast Food Corner, Belleville', 'Vaishno Bhojnalaya, Belleville', 'Kylin Experience, Belleville', 'Twomato Foods, Belleville', '-', '-'],
+Attractions (1 per day): ['Celebration River Cruises, Moline', 'Labor & Industrial Museum, Belleville', 'Old Brewery District Mural, Belleville', 'St. Clair County Historical Society, Belleville', '-'],
+Accommodations (1 per city): ['Sunny duplex near Central Park, Moline', 'Near Yankee Stadium, Belleville']

@@ -1,0 +1,6 @@
+Destination cities: ['Nashville'],
+Transportation dates: ['2022-03-23', '2022-03-25'],
+Transportation methods between cities: ['Flight Number: F3985882, from Panama City to Nashville, Departure Time: 07:24, Arrival Time: 08:51', 'Self-driving, from Nashville to Panama City, duration: 7 hours 23 mins, distance: 735 km, cost: 36'],
+Restaurants (3 meals per day): ['Veg Hut, Nashville', 'Twigly, Nashville', 'The Toddy Shop, Nashville', 'Kettle & Kegs, Nashville', 'Full Dabba, Nashville', 'Kargo, Nashville', '-', '-', '-'],
+Attractions (1 per day): ['Nashville Zoo at Grassmere, Nashville', 'Country Music Hall of Fame and Museum, Nashville', '-'],
+Accommodations (1 per city): ['Lovely room in heart of Williamsburg, Nashville']

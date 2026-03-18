@@ -1,0 +1,6 @@
+Destination cities: ['Burbank'],
+Transportation dates: ['2022-03-12', '2022-03-14'],
+Transportation methods between cities: ['Flight Number: F3846241, from Salt Lake City to Burbank, Departure Time: 08:08, Arrival Time: 09:03', 'Flight Number: F3852199, from Burbank to Salt Lake City, Departure Time: 23:57, Arrival Time: 02:43'],
+Restaurants (3 meals per day): ["Nalwa's Hotspot, Burbank", 'The Flying Pan, Burbank', 'KC Bakers, Burbank', 'Public Cafe, Burbank', 'Zouk Tea Bar & Grill, Burbank', 'Cafe Coffee Day, Burbank', '-', '-', '-'],
+Attractions (1 per day): ['Martial Arts History Museum, Burbank', 'Gordon R Howard Museum, Burbank', '-'],
+Accommodations (1 per city): ['Pleasant 1 bedroom apartment in Harlem Brownstone, Burbank']

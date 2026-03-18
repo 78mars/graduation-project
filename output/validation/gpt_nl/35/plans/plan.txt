@@ -1,0 +1,6 @@
+Destination cities: ['Wilmington', 'Charlotte'],
+Transportation dates: ['2022-03-23', '2022-03-26', '2022-03-27'],
+Transportation methods between cities: ['taxi, from Gainesville to Wilmington, duration: 7 hours 29 mins, distance: 814 km, cost: 814', 'Flight Number: F4061669, from Wilmington to Charlotte, Departure Time: 20:20, Arrival Time: 21:24', 'Flight Number: F3790095, from Charlotte to Gainesville, Departure Time: 21:29, Arrival Time: 22:51'],
+Restaurants (3 meals per day): ['Kebabish, Wilmington', 'Aggarwal Sweet Corner, Wilmington', 'Chaska By Taste, Wilmington', 'Taco Bus, Wilmington', 'Rose Cafe, Wilmington', 'ToLoveFromLove, Wilmington', 'Hungry Folks, Wilmington', "Moonie's Texas Barbecue, Wilmington", "Karim's, Wilmington", 'Biryani Blues, Wilmington', 'Chicken Kraft, Wilmington', 'Bandit Burrito, Wilmington', "Grover's - The Baker Shop, Charlotte", 'Kylin Skybar, Charlotte', 'Olive Tree Cafe, Charlotte'],
+Attractions (1 per day): ['Museum of the Bizarre, Wilmington', 'Cape Fear Museum of History and Science, Wilmington', 'Wilmington Railroad Museum, Wilmington', 'Bellamy Mansion Museum, Wilmington', 'Discovery Place Science, Charlotte'],
+Accommodations (1 per city): ['BEAUTIFUL&BRIGHT 1 bd (E. Village), Wilmington', 'Luxury 2 bdr/2 bath prime Williamburg, Charlotte']

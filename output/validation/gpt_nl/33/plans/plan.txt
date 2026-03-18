@@ -1,0 +1,6 @@
+Destination cities: ['Seattle', 'Wenatchee'],
+Transportation dates: ['2022-03-23', '2022-03-24', '2022-03-27'],
+Transportation methods between cities: ['Self-driving, from Denver to Seattle, duration: 19 hours 14 mins, distance: 2,103 km, cost: 105', 'Self-driving, from Seattle to Wenatchee, duration: 2 hours 33 mins, distance: 238 km, cost: 11', 'Self-driving, from Wenatchee to Denver, duration: 18 hours 10 mins, distance: 2,027 km, cost: 101'],
+Restaurants (3 meals per day): ['-', '-', '-', 'The Square - Hotel Novotel, Wenatchee', 'Yo! China, Wenatchee', 'Bengal Sweet Palace, Wenatchee', 'Cup Cakes - Radisson Blu, Wenatchee', 'Cake N Gifts, Wenatchee', 'Mirchievous, Wenatchee', 'New Madras Cafe, Wenatchee', 'Mithaas, Wenatchee', 'Wah G Wah, Wenatchee', 'Bunz & Dogz, Wenatchee', 'Eat Golf Repeat, Wenatchee', '-'],
+Attractions (1 per day): ['-', 'Wenatchee Valley Museum & Cultural Center, Wenatchee', 'Wenatchee Riverfront Park, Wenatchee', 'Ohme Gardens, Wenatchee', 'Wenatchee Confluence State Park, Wenatchee'],
+Accommodations (1 per city): ['Comfort Haven, Seattle', 'Tranquil Room in Manhattan, Wenatchee']

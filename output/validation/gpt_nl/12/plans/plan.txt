@@ -1,0 +1,6 @@
+Destination cities: ['Appleton'],
+Transportation dates: ['2022-03-19', '2022-03-21'],
+Transportation methods between cities: ['Flight Number: F3574992, from St. Petersburg to Appleton, Departure Time: 22:51, Arrival Time: 00:42', 'Flight Number: F3578689, from Appleton to St. Petersburg, Departure Time: 07:19, Arrival Time: 11:01'],
+Restaurants (3 meals per day): ['Valonia, Appleton', 'Fire n Ice, Appleton', 'The Kathis, Appleton', 'Yaadgaar, Appleton', "Mathew's Cafe, Appleton", 'Peshawari Delux Restaurant, Appleton', 'Side Wok, Appleton', '-', '-'],
+Attractions (1 per day): ['The History Museum at the Castle, Appleton', 'Hearthstone Historic House Museum, Appleton', '-'],
+Accommodations (1 per city): ['Stylish, convenient, renovated- 2 min to subway -, Appleton']

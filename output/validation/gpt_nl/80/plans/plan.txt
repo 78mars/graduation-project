@@ -1,0 +1,6 @@
+Destination cities: ['Chicago'],
+Transportation dates: ['2022-03-24', '2022-03-26'],
+Transportation methods between cities: ['Self-driving, from Atlanta to Chicago, duration: 10 hours 44 mins, distance: 1,154 km, cost: 57', 'Self-driving, from Chicago to Atlanta, duration: 10 hours 44 mins, distance: 1,153 km, cost: 57'],
+Restaurants (3 meals per day): ['-', '-', 'FIO Cookhouse and Bar, Chicago', 'Gyan Vaishnav, Chicago', 'Urban Palate, Chicago', 'Subway, Chicago', 'Whomely, Chicago', '-', '-'],
+Attractions (1 per day): ['Navy Pier, Chicago', 'Skydeck Chicago, Chicago', '-'],
+Accommodations (1 per city): ['Discounted! Cute Unique 2BR Apartment in SoHo, Chicago']

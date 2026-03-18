@@ -1,0 +1,6 @@
+Destination cities: ['Fort Myers', 'Gainesville'],
+Transportation dates: ['2022-03-15', '2022-03-18', '2022-03-19'],
+Transportation methods between cities: ['Self-driving, from St. Louis to Fort Myers, duration: 16 hours 19 mins, distance: 1,814 km, cost: 90', 'Self-driving, from Fort Myers to Gainesville, duration: 3 hours 43 mins, distance: 399 km, cost: 19', 'Self-driving, from Gainesville to St. Louis, duration: 12 hours 55 mins, distance: 1,425 km, cost: 71'],
+Restaurants (3 meals per day): ['-', '-', 'Moti Mahal Delux Tandoori Trail, Fort Myers', 'Delicious Treasure, Fort Myers', 'Hari Om Bhojanalaya, Fort Myers', 'Red Chilli, Fort Myers', 'Eggers Madhouse, Fort Myers', 'Hungry House Pizzas & More, Fort Myers', 'Gymkhana, Fort Myers', 'Prince Chicken & Mutton Shop, Gainesville', 'Eatopia, Gainesville', 'Riyaz Biryani Corner, Gainesville', 'Zaika Hindustani, Gainesville', '-', '-'],
+Attractions (1 per day): ['Edison & Ford Winter Estates, Fort Myers', 'IMAG History & Science Center, Fort Myers', 'River District, Fort Myers', 'Kanapaha Botanical Gardens, Gainesville', '-'],
+Accommodations (1 per city): ['Basement suite in Bushwick, 4 minutes from the M!, Fort Myers', 'Bed Stuy Brownstone 50 steps to the Train :), Gainesville']

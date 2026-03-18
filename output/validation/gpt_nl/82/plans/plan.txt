@@ -1,0 +1,6 @@
+Destination cities: ['Abilene', 'Lubbock'],
+Transportation dates: ['2022-03-27', '2022-03-29', '2022-03-31'],
+Transportation methods between cities: ['Self-driving, from Miami to Abilene, duration: 21 hours 35 mins, distance: 2,405 km, cost: 120', 'Self-driving, from Abilene to Lubbock, duration: 2 hours 31 mins, distance: 263 km, cost: 13', 'Self-driving, from Lubbock to Miami, duration: 23 hours 56 mins, distance: 2,664 km, cost: 133'],
+Restaurants (3 meals per day): ['-', '-', '-', 'Aggarwal Sweet & Bakers, Abilene', 'Scrummy Bites, Abilene', 'Mx Corn, Abilene', 'Assam Tea Corner, Lubbock', '3 Squares Diner, Lubbock', 'Sultanat, Lubbock', 'Cantinho da Gula, Lubbock', 'Punjabi Chaap Corner, Lubbock', 'Paris 6 Classique, Lubbock', 'Grand Barbeque Buffet Restaurant, Lubbock', "Kapoor's Sanjha Chulha, Lubbock", "Domino's Pizza, Lubbock"],
+Attractions (1 per day): ['-', 'The Grace Museum, Abilene', 'National Ranching Heritage Center, Lubbock', 'Mackenzie Main City Park, Lubbock', 'American Windmill Museum, Lubbock'],
+Accommodations (1 per city): ['Cozy Artists Apartment in Central Harlem, Abilene', 'The Perfect Queens Getaway!, Lubbock']

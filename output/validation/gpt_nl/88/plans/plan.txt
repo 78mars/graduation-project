@@ -1,0 +1,6 @@
+Destination cities: ['Augusta', 'Decatur'],
+Transportation dates: ['2022-03-16', '2022-03-17', '2022-03-20'],
+Transportation methods between cities: ['Self-driving, from Syracuse to Augusta, duration: 13 hours 17 mins, distance: 1,431 km, cost: 71', 'Self-driving, from Augusta to Decatur, duration: 2 hours 19 mins, distance: 229 km, cost: 11', 'Self-driving, from Decatur to Syracuse, duration: 14 hours 26 mins, distance: 1,542 km, cost: 77'],
+Restaurants (3 meals per day): ['-', '-', 'Ananda Food Express, Augusta', 'Alam Muradabadi & Hyderabadi Biryani, Decatur', 'Dawat-E-Chaman, Decatur', 'Starbucks, Decatur', 'Quality Restaurant, Decatur', "Yamu's Panchayat, Decatur", 'Anjlika Pastry Shop, Decatur', 'Viva Hyderabad, Decatur', 'Auroville Bakery, Decatur', 'Chinese Fast Food Corner, Decatur', 'The Oudh - The Ashok, Decatur', '-', '-'],
+Attractions (1 per day): ['Phinizy Swamp Nature Park, Augusta', 'Glenlake Park, Decatur', 'Toy Park, Decatur', 'Decatur Square, Decatur', '-'],
+Accommodations (1 per city): ['Bright and cozy bedroom in Williamsburg, Augusta', 'Cozy Private Room, Decatur']

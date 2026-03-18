@@ -1,0 +1,6 @@
+Destination cities: ['Alamosa', 'Grand Junction'],
+Transportation dates: ['2022-03-13', '2022-03-16', '2022-03-17'],
+Transportation methods between cities: ['Self-driving, from Los Angeles to Alamosa, duration: 14 hours 39 mins, distance: 1,487 km, cost: 74', 'Self-driving, from Alamosa to Grand Junction, duration: 4 hours 29 mins, distance: 396 km, cost: 19', 'Self-driving, from Grand Junction to Los Angeles, duration: 11 hours 19 mins, distance: 1,248 km, cost: 62'],
+Restaurants (3 meals per day): ['-', 'Mehak Restaurant, Alamosa', 'Shri Durga Dosa Corner, Alamosa', 'Moti Sweets, Alamosa', 'Good Luck Cafe, Alamosa', 'South Cafe, Alamosa', 'Hamburg To Hyderabad, Alamosa', 'Cafe Delhi Heights, Alamosa', 'Baskin Robbins, Alamosa', 'Curries & Kebabs, Grand Junction', 'Pizza Station, Grand Junction', 'Facebook Fast Food, Grand Junction', 'Nukkadwala, Grand Junction', 'Big B Pastry Shop, Grand Junction', '-'],
+Attractions (1 per day): ['Rio Grande Farm Park, Alamosa', 'San Luis Valley Museum | Alamosa, Alamosa', 'Cole Park, Alamosa', 'Western Colorado Botanical Gardens, Grand Junction', '-'],
+Accommodations (1 per city): ['Renovated Studio Apt! Walk to the Subway & Ferry!, Alamosa', 'Cool room Manhattan - Sleeps up to 3 guests, Grand Junction']

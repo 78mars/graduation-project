@@ -1,0 +1,6 @@
+Destination cities: ['Madison', 'Mosinee'],
+Transportation dates: ['2022-03-13', '2022-03-16', '2022-03-17'],
+Transportation methods between cities: ['Self-driving, from Newark to Madison, duration: 14 hours 3 mins, distance: 1,490 km, cost: 74', 'Self-driving, from Madison to Mosinee, duration: 2 hours 3 mins, distance: 209 km, cost: 10', 'Self-driving, from Mosinee to Newark, duration: 15 hours 32 mins, distance: 1,695 km, cost: 84'],
+Restaurants (3 meals per day): ['-', 'Cherry Bar - The Leela Ambience Convention Hotel, Madison', 'Shri G, Madison', 'Buta Singh Da Dhabba, Madison', 'Hot & Sour, Madison', 'Hyderabad Delights, Madison', 'Chawla Chicken, Madison', '99 North Restaurant, Madison', 'Civerinos, Madison', 'The Chaiwalas, Mosinee', 'Pizza Hut, Mosinee', 'MyLoveBiryani.Com, Mosinee', 'Green Chick Chop, Mosinee', 'Amul Cafe, Mosinee', '-'],
+Attractions (1 per day): ['Olbrich Botanical Gardens, Madison', 'Chazen Museum of Art, Madison', "Madison Children's Museum, Madison", 'Big Eau Pleine County Park, Mosinee', '-'],
+Accommodations (1 per city): ['Perfectly Located UpperWest Futon, Madison', 'Where Dreams are made of NYC, Mosinee']

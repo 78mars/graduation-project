@@ -1,0 +1,6 @@
+Destination cities: ['Hilton Head'],
+Transportation dates: ['2022-03-26', '2022-03-28'],
+Transportation methods between cities: ['Self-driving, from Charlotte to Hilton Head, duration: 3 hours 49 mins, distance: 398 km, cost: 19', 'Flight Number: F4056985, from Hilton Head to Charlotte, Departure Time: 20:07, Arrival Time: 21:31'],
+Restaurants (3 meals per day): ['Connoisseur, Hilton Head', "K Raga's, Hilton Head", 'Old Delhi Food Factory, Hilton Head', 'Sikkim Fast Food, Hilton Head', 'Bittoo Murge Wala, Hilton Head', 'Dhaba Ambarsariya, Hilton Head', 'MR.D - Deliciousness Delivered, Hilton Head', 'Twenty Four Seven, Hilton Head', 'Anand Ji Restaurant, Hilton Head'],
+Attractions (1 per day): ['Coligny Beach Park, Hilton Head', 'Harbour Town Lighthouse, Hilton Head', 'Coastal Discovery Museum, Hilton Head'],
+Accommodations (1 per city): ['Spacious Bright Top Floor Apt w/ Balcony in LIC 1, Hilton Head']

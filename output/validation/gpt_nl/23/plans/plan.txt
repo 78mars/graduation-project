@@ -1,0 +1,6 @@
+Destination cities: ['Abilene', 'Amarillo'],
+Transportation dates: ['2022-03-14', '2022-03-17', '2022-03-18'],
+Transportation methods between cities: ['Self-driving, from Little Rock to Abilene, duration: 7 hours 19 mins, distance: 803 km, cost: 40', 'Self-driving, from Abilene to Amarillo, duration: 4 hours 10 mins, distance: 446 km, cost: 22', 'Self-driving, from Amarillo to Little Rock, duration: 8 hours 30 mins, distance: 963 km, cost: 48'],
+Restaurants (3 meals per day): ['-', 'Piyu Fast Food, Abilene', "Tomato's, Abilene", 'Cakes Degree, Abilene', 'Dilli Darbar, Abilene', 'Aggarwal Sweet & Bakers, Abilene', 'Thai Garden, Abilene', 'Chateau Garlic, Abilene', 'Linx - Premier Inn, Abilene', 'Mehfil Tawa Tandoor, Amarillo', 'Taneja Bakery, Amarillo', 'Foresto Lawn & Restaurant, Amarillo', 'Komachi, Amarillo', '-', '-'],
+Attractions (1 per day): ['The Grace Museum, Abilene', 'Historic Fort Phantom Hill, Abilene', 'Frontier Texas!, Abilene', 'Don Harrington Discovery Center, Amarillo', '-'],
+Accommodations (1 per city): ['Cozy Artists Apartment in Central Harlem, Abilene', 'Private Master Bedroom w/Garden 14 min to Union Sq, Amarillo']

@@ -1,0 +1,6 @@
+Destination cities: ['Alamosa', 'Grand Junction'],
+Transportation dates: ['2022-03-14', '2022-03-15', '2022-03-18'],
+Transportation methods between cities: ['Self-driving, from Omaha to Alamosa, duration: 10 hours 51 mins, distance: 1,126 km, cost: 56', 'Self-driving, from Alamosa to Grand Junction, duration: 4 hours 29 mins, distance: 396 km, cost: 19', 'Self-driving, from Grand Junction to Omaha, duration: 11 hours 10 mins, distance: 1,253 km, cost: 62'],
+Restaurants (3 meals per day): ['-', 'Street Foods by Punjab Grill, Alamosa', 'Riverwalk Cafe, Alamosa', 'Coffee Culture, Grand Junction', 'Thakur Bakers, Grand Junction', "Austin's BBQ and Oyster Bar, Grand Junction", 'Food Daddy, Grand Junction', 'Pind Balluchi, Grand Junction', 'Shanghai Bar & Lounge - The Bristol Hotel, Grand Junction', 'Pizza Station, Grand Junction', 'Moti Mahal Delux Tandoori Trail, Grand Junction', 'Punjab Da Pind, Grand Junction', 'Om Ji Bhature Wale, Grand Junction', 'Sinfully Yours, Grand Junction', '-'],
+Attractions (1 per day): ['Cole Park, Alamosa', 'Western Colorado Botanical Gardens, Grand Junction', 'Museum of the West, Museums of Western Colorado, Grand Junction', 'Eureka! McConnell Science Museum, Grand Junction', '-'],
+Accommodations (1 per city): ['Sunny Chelsea Studio, Alamosa', 'Lovely 2-Bedroom Near Prospect Park, Grand Junction']

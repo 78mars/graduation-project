@@ -1,0 +1,6 @@
+Destination cities: ['Baltimore'],
+Transportation dates: ['2022-03-04', '2022-03-06'],
+Transportation methods between cities: ['Flight Number: F3969954, from Pittsburgh to Baltimore, Departure Time: 16:51, Arrival Time: 17:49', 'Flight Number: F3994096, from Baltimore to Pittsburgh, Departure Time: 21:45, Arrival Time: 22:44'],
+Restaurants (3 meals per day): ['-', '-', 'Finest Pizzeria, Baltimore', 'The Punjabiis Restro Bar, Baltimore', 'The Pirates Of China Town, Baltimore', 'Green Chick Chop, Baltimore', 'Shaolin, Baltimore', 'The Retriever, Baltimore', 'The Manhattan Fish Market, Baltimore'],
+Attractions (1 per day): ['National Aquarium, Baltimore', 'The Walters Art Museum, Baltimore', 'Fort McHenry National Monument and Historic Shrine, Baltimore'],
+Accommodations (1 per city): ['Cozy Shared Studio 10 minutes from Times Square!, Baltimore']

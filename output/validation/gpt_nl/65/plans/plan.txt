@@ -1,0 +1,6 @@
+Destination cities: ['Bozeman'],
+Transportation dates: ['2022-03-17', '2022-03-19'],
+Transportation methods between cities: ['Flight Number: F4023282, from Denver to Bozeman, Departure Time: 12:09, Arrival Time: 13:56', 'Self-driving, from Bozeman to Denver, duration: 9 hours 46 mins, distance: 1,115 km, cost: 55'],
+Restaurants (3 meals per day): ['-', 'Jiquitaia, Bozeman', 'Sweta Restaurant, Bozeman', 'Zaroob, Bozeman', 'Side Wok, Bozeman', 'Green Vally Chiiness Food, Bozeman', 'Italize, Bozeman', '-', '-'],
+Attractions (1 per day): ['Museum of the Rockies, Bozeman', 'Gallatin History Museum, Bozeman', '-'],
+Accommodations (1 per city): ['Sun-Filled Artist Loft in Private Townhouse, Bozeman']

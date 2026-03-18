@@ -1,0 +1,6 @@
+Destination cities: ['Charleston', 'Hilton Head'],
+Transportation dates: ['2022-03-02', '2022-03-05', '2022-03-06'],
+Transportation methods between cities: ['Self-driving, from Latrobe to Charleston, duration: 10 hours 9 mins, distance: 1,040 km, cost: 52', 'Self-driving, from Charleston to Hilton Head, duration: 2 hours 2 mins, distance: 158 km, cost: 7', 'Self-driving, from Hilton Head to Latrobe, duration: 10 hours 48 mins, distance: 1,100 km, cost: 55'],
+Restaurants (3 meals per day): ['-', 'Virundu, Charleston', 'Shivam Fast Food, Charleston', 'D韄ner Grill, Charleston', 'The Yolmo Kitchen, Charleston', 'Hotel RRR Mysore, Charleston', 'Stillwater on Belmore, Charleston', 'Super Loco, Charleston', 'Fast Trax, Charleston', 'Royal Bakery, Hilton Head', 'Lazeez Rasoi, Hilton Head', 'Wrapster, Hilton Head', 'Tpot, Hilton Head', '-', '-'],
+Attractions (1 per day): ['Boone Hall Plantation & Gardens, Charleston', 'Old Slave Mart Museum, Charleston', 'Middleton Place, Charleston', 'Adventure Hilton Head, Hilton Head', '-'],
+Accommodations (1 per city): ['Modern 1 Bedroom with Large Windows, Lots of Light, Charleston', 'Your cozy and comfy space near 7 train, Hilton Head']

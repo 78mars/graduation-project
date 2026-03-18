@@ -5,116 +5,159 @@ from utils.func import extract_before_parenthesis
 from z3 import *
 import numpy as np
 import copy
+import sqlite3
+import os
 
 class Flights:
 
-    def __init__(self, path="database/flights/clean_Flights_2022.csv"):
-        self.path = path
-        self.data = None
+    def __init__(self, path="database/flights.db"):
+        # 【关键修改】指向 .db 文件
+        self.path = path 
+        
+        # 【关键修改】不再读取 CSV 到 self.data，而是检查数据库是否存在
+        if not os.path.exists(self.path):
+            # 如果你之前没有运行 convert_db.py，这里会报错
+            raise FileNotFoundError(f"❌ 找不到数据库文件: {self.path}。请确认文件路径或运行 convert_db.py！")
 
-        self.data = pd.read_csv(self.path).dropna()[['Flight Number', 'Price', 'DepTime', 'ArrTime', 'ActualElapsedTime','FlightDate','OriginCityName','DestCityName','Distance']]
-        print("Flights API loaded.")
+        print(f"Flights API loaded. (Connected to {self.path})")
+        
+        # --- 保持原有的 Z3 逻辑不变 ---
         List = Datatype('List')
-        # Constructor cons: (Int, List) -> List
         List.declare('cons', ('car', RealSort()), ('cdr', List))
-        # Constructor nil: List
         List.declare('nil')
-        # Create the datatype
         self.List = List.create()
         self.cons = self.List.cons
         self.car  = self.List.car
         self.cdr  = self.List.cdr
         self.nil  = self.List.nil
 
+    # --- 辅助函数：执行 SQL 查询并返回 DataFrame ---
+    def _query_db(self, sql, params=()):
+        conn = sqlite3.connect(self.path)
+        try:
+            # 使用 pandas 读取 sql 结果，格式和原来保持一致
+            df = pd.read_sql_query(sql, conn, params=params)
+        except Exception as e:
+            print(f"SQL Error: {e}")
+            df = pd.DataFrame() # 出错返回空表
+        finally:
+            conn.close()
+        return df
+
     def load_db(self):
-        self.data = pd.read_csv(self.path).dropna().rename(columns={'Unnamed: 0': 'Flight Number'})
+        # 原版是重新读 CSV，现在不需要做任何事
+        print("DB loading handled via SQLite connection.")
 
     def run_check(self, origin, destination, departure_date):
-        results = self.data[self.data["OriginCityName"] == origin]
-        results = results[results["DestCityName"] == destination]
-        results = results[results["FlightDate"] == departure_date]
-        if len(results) == 0:
+        # 修改: 使用 SQL 查询计数
+        sql = """
+        SELECT count(*) as cnt FROM flights 
+        WHERE OriginCityName = ? AND DestCityName = ? AND FlightDate = ?
+        """
+        # 注意：这里假设你的表名是 flights
+        df = self._query_db(sql, params=(origin, destination, departure_date))
+        if df.empty:
+            count = 0
+        else:
+            count = df['cnt'][0]
+        
+        if count == 0:
             return "There is no flight from {} to {} on {}.".format(origin, destination, departure_date)
         else:
             return "Flight exists from {} to {} on {}.".format(origin, destination, departure_date)
     
     def run_search(self, origin, departure_date):
-        results = self.data[self.data["OriginCityName"] == origin]
-        results = results[results["FlightDate"] == departure_date]
-        if len(results) > 0:
-            return np.unique(np.array(results['DestCityName']))
+        # 修改: SQL 查询
+        sql = "SELECT DISTINCT DestCityName FROM flights WHERE OriginCityName = ? AND FlightDate = ?"
+        df = self._query_db(sql, params=(origin, departure_date))
+        
+        if len(df) > 0:
+            return np.unique(np.array(df['DestCityName']))
         else:
             return "There is no flight from {} on {}.".format(origin, departure_date)
         
-    def run(self,
-            origin: str,
-            destination: str,
-            departure_date: str,
-            ) -> DataFrame:
+    def run(self, origin: str, destination: str, departure_date: str) -> DataFrame:
         """Search for flights by origin, destination, and departure date."""
-        results = self.data[self.data["OriginCityName"] == origin]
-        results = results[results["DestCityName"] == destination]
-        results = results[results["FlightDate"] == departure_date]
+        sql = "SELECT * FROM flights WHERE OriginCityName = ? AND DestCityName = ? AND FlightDate = ?"
+        results = self._query_db(sql, params=(origin, destination, departure_date))
+        
         if len(results) == 0:
             return "There is no flight from {} to {} on {}.".format(origin, destination, departure_date)
         return results
 
-    def run_for_all_cities_and_dates(self,
-            origin: str,
-            all_cities: list,
-            cities_list: list,
-            departure_dates: list,
-            ) -> DataFrame:
-        """Search for flights by origin, destination, and departure date."""
+    def run_for_all_cities_and_dates(self, origin: str, all_cities: list, cities_list: list, departure_dates: list):
+        """保持原有 Z3 逻辑，但内部循环改为 SQL 查询"""
         def convert_time(times):
             output = []
             for time in times:
-                hour = time.split(':')[0]
-                minute = time.split(':')[1]
-                time_float = int(hour) + float(minute)/60
-                output.append(time_float)
+                try:
+                    # 增加 str() 转换，防止 float 类型导致 split 报错
+                    hour = str(time).split(':')[0]
+                    minute = str(time).split(':')[1]
+                    time_float = int(hour) + float(minute)/60
+                    output.append(time_float)
+                except:
+                    output.append(0.0)
             return output
-        # cities.append(origin)
+
         cities = copy.deepcopy(cities_list)
         cities.insert(0, origin)
-        all_cities = copy.deepcopy(all_cities)
-        all_cities.insert(0, origin)
-        results = Array('flights', IntSort(), IntSort(), IntSort(), IntSort(), ArraySort(IntSort(), RealSort())) # ori, dest, date, [Price, DepTime, ArrTime], info
+        all_cities_copy = copy.deepcopy(all_cities)
+        all_cities_copy.insert(0, origin)
+        
+        results = Array('flights', IntSort(), IntSort(), IntSort(), IntSort(), ArraySort(IntSort(), RealSort())) 
+        
+        # 连接数据库一次，避免循环内频繁开关连接
+        conn = sqlite3.connect(self.path)
+        
         for i, ori in enumerate(cities):
-            if i!= len(cities)-1:
+            if i != len(cities)-1:
                 destination = cities[i+1]
             else:
                 destination = cities[0]
+            
             for d, departure_date in enumerate(departure_dates):
-                # print(origin, destination)
-                result = self.data[self.data["OriginCityName"] == ori]
-                # print(result)
-                result = result[result["DestCityName"] == destination]
-                result = result[result["FlightDate"] == departure_date]
-                if len(result) != 0:
+                # 关键修改：循环内查库
+                sql = "SELECT * FROM flights WHERE OriginCityName = ? AND DestCityName = ? AND FlightDate = ?"
+                result_df = pd.read_sql_query(sql, conn, params=(ori, destination, departure_date))
+                
+                # --- 下面是原本的 Z3 填充逻辑，完全保持不动 ---
+                if len(result_df) != 0:
                     price = Array('Price', IntSort(), RealSort())
                     depTime = Array('DepTime', IntSort(), RealSort())
                     arrTime = Array('ArrTime', IntSort(), RealSort())
                     length = Array('Length', IntSort(), RealSort())
-                    DepTime = convert_time(np.array(result)[:,2])
-                    ArrTime = convert_time(np.array(result)[:,3])
-                    length = Store(length, 0, len(np.array(result)[:,1]))
-                    for index in range(np.array(result).shape[0]):
-                        price = Store(price, index, np.array(result)[:,1][index])
-                        depTime = Store(depTime, index, DepTime[index])
-                        arrTime = Store(arrTime, index, ArrTime[index])
-                    results = Store(results, all_cities.index(ori), all_cities.index(destination), d, 0, price)
-                    results = Store(results, all_cities.index(ori), all_cities.index(destination), d, 1, depTime)
-                    results = Store(results, all_cities.index(ori), all_cities.index(destination), d, 2, arrTime)
-                    results = Store(results, all_cities.index(ori), all_cities.index(destination), d, 3, length)
+                    
+                    DepTime_vals = convert_time(result_df['DepTime'].values)
+                    ArrTime_vals = convert_time(result_df['ArrTime'].values)
+                    prices_vals = result_df['Price'].values
+                    
+                    rows_count = len(result_df)
+                    length = Store(length, 0, rows_count)
+                    
+                    for index in range(rows_count):
+                        price = Store(price, index, float(prices_vals[index])) 
+                        depTime = Store(depTime, index, DepTime_vals[index])
+                        arrTime = Store(arrTime, index, ArrTime_vals[index])
+                    
+                    ori_idx = all_cities_copy.index(ori)
+                    dest_idx = all_cities_copy.index(destination)
+                    
+                    results = Store(results, ori_idx, dest_idx, d, 0, price)
+                    results = Store(results, ori_idx, dest_idx, d, 1, depTime)
+                    results = Store(results, ori_idx, dest_idx, d, 2, arrTime)
+                    results = Store(results, ori_idx, dest_idx, d, 3, length)
                 else:
-                    # import pdb; pdb.set_trace()
                     length = Array('Length', IntSort(), RealSort())
                     length = Store(length, 0, -1)
-                    results = Store(results, all_cities.index(ori), all_cities.index(destination), d, 3, length)
+                    ori_idx = all_cities_copy.index(ori)
+                    dest_idx = all_cities_copy.index(destination)
+                    results = Store(results, ori_idx, dest_idx, d, 3, length)
+        
+        conn.close()
         return results
-    
 
+    # --- 下面的辅助函数保持原样 ---
     def get_info(self, info, i, j, d, key):
         element = ['Price', 'DepTime', 'ArrTime', 'Length']
         if type(i) == str and type(j) == str:
@@ -137,105 +180,25 @@ class Flights:
     def get_info_for_index(self, price_list, index):
         return Select(price_list, index)
     
-    def run_for_annotation(self,
-            origin: str,
-            destination: str,
-            departure_date: str,
-            ) -> DataFrame:
-        """Search for flights by origin, destination, and departure date."""
-        results = self.data[self.data["OriginCityName"] == extract_before_parenthesis(origin)]
-        results = results[results["DestCityName"] == extract_before_parenthesis(destination)]
-        results = results[results["FlightDate"] == departure_date]
-        # if order == "ascPrice":
-        #     results = results.sort_values(by=["Price"], ascending=True)
-        # elif order == "descPrice":
-        #     results = results.sort_values(by=["Price"], ascending=False)
-        # elif order == "ascDepTime":
-        #     results = results.sort_values(by=["DepTime"], ascending=True)
-        # elif order == "descDepTime":
-        #     results = results.sort_values(by=["DepTime"], ascending=False)
-        # elif order == "ascArrTime":
-        #     results = results.sort_values(by=["ArrTime"], ascending=True)
-        # elif order == "descArrTime":
-        #     results = results.sort_values(by=["ArrTime"], ascending=False)
+    def run_for_annotation(self, origin: str, destination: str, departure_date: str) -> DataFrame:
+        # 修改: 适配 SQL
+        ori_clean = extract_before_parenthesis(origin)
+        dest_clean = extract_before_parenthesis(destination)
+        
+        sql = "SELECT * FROM flights WHERE OriginCityName = ? AND DestCityName = ? AND FlightDate = ?"
+        results = self._query_db(sql, params=(ori_clean, dest_clean, departure_date))
+        
         return results.to_string(index=False)
 
     def get_city_set(self):
-        city_set = set()
-        for unit in self.data['data']:
-            city_set.add(unit[5])
-            city_set.add(unit[6])
-
-
-
-
-
-    # def run_for_all_cities_and_dates(self,
-    #         origin: str,
-    #         cities: list,
-    #         departure_dates: list,
-    #         ) -> DataFrame:
-    #     """Search for flights by origin, destination, and departure date."""
-    #     def construct(values):
-    #         if len(values) == 1:
-    #             return self.cons(values[0], self.nil)
-    #         else:
-    #             return self.cons(values[0], construct(values[1:]))
-        
-    #     def convert_time(times):
-    #         output = []
-    #         for time in times:
-    #             hour = time.split(':')[0]
-    #             minute = time.split(':')[1]
-    #             # output.append(int(hour) + float(minute)/60)
-    #             time_float = int(hour) + float(minute)/60
-    #             if time_float <= 8:
-    #                 output.append(3)
-    #             elif time_float <= 12:
-    #                 output.append(2)
-    #             elif time_float <= 20:
-    #                 output.append(1)
-    #             else:
-    #                 output.append(0)
-    #         return output
-    #     cities.append(origin)
-    #     results = Array('flights', IntSort(), IntSort(), IntSort(), StringSort(), self.List) # ori, dest, date, [Price, DepTime, ArrTime], info
-    #     for i, origin in enumerate(cities):
-    #         for j, destination in enumerate(cities):
-    #             for d, departure_date in enumerate(departure_dates):
-    #                 result = self.data[self.data["OriginCityName"] == origin]
-    #                 result = result[result["DestCityName"] == destination]
-    #                 result = result[result["FlightDate"] == departure_date]
-    #                 if len(result) != 0:
-    #                     Store(results, i, j, d, String('Price'), construct(np.array(result)[:,1]))
-    #                     DepTime = construct(convert_time(np.array(result)[:,2]))
-    #                     ArrTime = construct(convert_time(np.array(result)[:,3]))
-    #                     Store(results, i, j, d, String('DepTime'), DepTime)
-    #                     Store(results, i, j, d, String('ArrTime'), ArrTime)
-    #     return results
-    
-    # def get_info(self, info, i, j, d, key):
-    #     info = Select(info, i, j, d, key)
-    #     info_copy = copy.deepcopy(info)
-    #     length = 0
-    #     import pdb; pdb.set_trace()
-    #     while simplify(info_copy != self.nil) == True:# returning false???
-    #         print("hi!!!!!")
-    #         import pdb; pdb.set_trace()
-    #         info_copy = simplify(self.cdr(info_copy))
-    #         length += 1 
-    #     import pdb; pdb.set_trace()
-    #     return info, length
-
-    # def get_price(self, price_list, index):
-    #     print('start')
-    #     price_list_copy = copy.deepcopy(price_list)
-    #     length = 0
-    #     # import pdb; pdb.set_trace()
-    #     while simplify(price_list_copy != self.nil) == True: # returning false????
-    #         print('hi')
-    #         price_list = self.car(price_list_copy)
-    #         price_list_copy = If(IntVal(length) == index, self.nil, self.cdr(price_list_copy))
-    #         length += 1
-    #     import pdb; pdb.set_trace()
-    #     return price_list
+        # 修改: SQL 获取所有城市，去重
+        conn = sqlite3.connect(self.path)
+        # 获取 OriginCityName 和 DestCityName 的并集
+        try:
+            df = pd.read_sql_query("SELECT DISTINCT OriginCityName FROM flights UNION SELECT DISTINCT DestCityName FROM flights", conn)
+            city_set = set(df.iloc[:, 0].tolist())
+        except:
+             city_set = set()
+        finally:
+            conn.close()
+        return city_set

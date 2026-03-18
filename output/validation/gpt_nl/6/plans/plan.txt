@@ -1,0 +1,6 @@
+Destination cities: ['San Diego'],
+Transportation dates: ['2022-03-05', '2022-03-07'],
+Transportation methods between cities: ['Flight Number: F3528556, from Detroit to San Diego, Departure Time: 08:33, Arrival Time: 10:36', 'Flight Number: F3528558, from San Diego to Detroit, Departure Time: 12:55, Arrival Time: 19:37'],
+Restaurants (3 meals per day): ['-', '-', 'Meraki, San Diego', 'Burger King, San Diego', 'Jetha Lal Ka Dhabha, San Diego', "Armaan's Restaurant, San Diego", 'Aamantran Bangla, San Diego', 'Chaudhary Di Hatti, San Diego', '-'],
+Attractions (1 per day): ['California Tower, San Diego', 'La Jolla Shores Park, San Diego', 'Cabrillo National Monument, San Diego'],
+Accommodations (1 per city): ['Spacious Room in Large 2 Bedroom Prewar Apartment, San Diego']

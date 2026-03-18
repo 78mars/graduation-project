@@ -1,0 +1,6 @@
+Destination cities: ['Baltimore'],
+Transportation dates: ['2022-03-15', '2022-03-17'],
+Transportation methods between cities: ['Self-driving, from Cleveland to Baltimore, duration: 5 hours 52 mins, distance: 603 km, cost: 30', 'Self-driving, from Baltimore to Cleveland, duration: 5 hours 51 mins, distance: 601 km, cost: 30'],
+Restaurants (3 meals per day): ['-', 'Giani, Baltimore', 'The Punjabiis Restro Bar, Baltimore', 'Green Chick Chop, Baltimore', 'The Retriever, Baltimore', 'The Manhattan Fish Market, Baltimore', '-', '-', '-'],
+Attractions (1 per day): ['National Aquarium, Baltimore', 'Fort McHenry National Monument and Historic Shrine, Baltimore', '-'],
+Accommodations (1 per city): ['Beautiful Double Room - Heart of Clinton Hill, BK, Baltimore']

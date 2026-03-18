@@ -1,0 +1,6 @@
+Destination cities: ['Palm Springs'],
+Transportation dates: ['2022-03-27', '2022-03-29'],
+Transportation methods between cities: ['Self-driving, from Denver to Palm Springs, duration: 15 hours 3 mins, distance: 1,651 km, cost: 82', 'Self-driving, from Palm Springs to Denver, duration: 14 hours 58 mins, distance: 1,649 km, cost: 82'],
+Restaurants (3 meals per day): ['-', '-', 'Green Valley Chinese Food, Palm Springs', 'Bar Gernika Basque Pub & Eatery, Palm Springs', 'Night Food Xprs, Palm Springs', 'Blos Cafe, Palm Springs', 'Sharazz, Palm Springs', 'Sufiaana, Palm Springs', '-'],
+Attractions (1 per day): ['Palm Springs Art Museum, Palm Springs', 'Walk of the Stars Palm Springs, Palm Springs', '-'],
+Accommodations (1 per city): ['Brooklyn Gem, Palm Springs']
